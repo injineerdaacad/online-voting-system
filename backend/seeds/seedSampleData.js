@@ -31,7 +31,7 @@ import { Department } from "../models/departmentModel.js";
 dotenv.config();
 
 const ADMIN_USERNAME = "admin";
-const ADMIN_EMAIL = "admin@ovs.kalsooni.com";
+const ADMIN_EMAIL = "admin@ovs.injineerdaacad.dev";
 
 const TITLES = {
   union: "SNU Student Union Election 2026",

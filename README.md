@@ -39,8 +39,8 @@ Primary use cases:
 
 ## Live Deployments
 - GitHub Repository: https://github.com/injineerdaacad/online-voting-system.git
-- Backend API Live: https://ovs-api.kalsooni.com
-- Frontend Dashboard Live: https://ovs.kalsooni.com
+- Backend API Live: https://ovs-api.injineerdaacad.dev
+- Frontend Dashboard Live: https://ovs.injineerdaacad.dev
 
 ## Architecture
 
@@ -363,7 +363,7 @@ node seeds/seedFacultyAdmins.js
 ## API Reference
 Base URLs:
 - Local: `http://localhost:5000`
-- Live backend: `https://ovs-api.kalsooni.com`
+- Live backend: `https://ovs-api.injineerdaacad.dev`
 
 ### Health
 - `GET /api/health`
@@ -479,8 +479,8 @@ Rooms:
   - CORS origins
   - Cloudinary (if used)
 - Current live links:
-  - Backend: https://ovs-api.kalsooni.com
-  - Frontend Live: https://ovs.kalsooni.com
+  - Backend: https://ovs-api.injineerdaacad.dev
+  - Frontend Live: https://ovs.injineerdaacad.dev
 
 ## Roles and Access
 

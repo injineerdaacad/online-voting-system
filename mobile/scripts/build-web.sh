@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the student app for the web (deployed to https://vote.kalsooni.com).
+# Build the student app for the web (deployed to https://vote.injineerdaacad.dev).
 #
 #   scripts/build-web.sh [output-dir]      default: dist-web
 #
@@ -8,7 +8,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 OUT="${1:-dist-web}"
-API_URL="${EXPO_PUBLIC_API_URL:-https://ovs-api.kalsooni.com}"
+API_URL="${EXPO_PUBLIC_API_URL:-https://ovs-api.injineerdaacad.dev}"
 
 # Keep an existing Vercel link across rebuilds
 LINK=""
