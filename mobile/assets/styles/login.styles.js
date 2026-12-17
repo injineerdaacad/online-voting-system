@@ -131,6 +131,21 @@ const styles = StyleSheet.create({
     color: COLORS.primary,
     fontWeight: "600",
   },
+  aboutContainer: {
+    marginTop: 16,
+    paddingHorizontal: 8,
+  },
+  aboutText: {
+    fontSize: 13,
+    lineHeight: 20,
+    textAlign: "center",
+    color: COLORS.textSecondary,
+  },
+  aboutLink: {
+    fontWeight: "600",
+    color: COLORS.primary,
+    textDecorationLine: "underline",
+  },
 });
 
 export default styles;

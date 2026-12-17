@@ -11,7 +11,6 @@ const SignIn: React.FC = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const currentYear = new Date().getFullYear();
 
   const { login } = useAuth();
   const navigate = useNavigate();
@@ -49,8 +48,8 @@ const SignIn: React.FC = () => {
               <div className="flex justify-center mb-8">
                 <div className="inline-flex items-center justify-center w-32 h-32 university-logo-container">
                   <img
-                    src="/images/brand/Logo.png"
-                    alt="Somali National University"
+                    src="/favicon.svg"
+                    alt=""
                     className="university-logo"
                   />
                 </div>
@@ -58,14 +57,14 @@ const SignIn: React.FC = () => {
 
               <div className="mb-6">
                 <h1 className="text-5xl lg:text-6xl font-black bg-gradient-to-r from-amber-600 via-blue-600 to-red-600 bg-clip-text text-transparent mb-2 leading-tight">
-                  Somali National University
+                  Online Voting System
                 </h1>
                 <div className="w-24 h-1 bg-gradient-to-r from-amber-500 to-blue-500 mx-auto rounded-full"></div>
               </div>
 
               <div className="mb-8">
                 <h2 className="text-3xl lg:text-4xl font-bold text-gray-800 dark:text-gray-200 mb-2">
-                  Online Voting System
+                  For university elections
                 </h2>
                 <div className="w-16 h-0.5 bg-gradient-to-r from-blue-500 to-amber-500 mx-auto rounded-full"></div>
               </div>
@@ -87,8 +86,8 @@ const SignIn: React.FC = () => {
                 <div className="flex justify-center mb-6">
                   <div className="inline-flex items-center justify-center w-24 h-24 university-logo-container-mobile">
                     <img
-                      src="/images/brand/Logo.png"
-                      alt="Somali National University"
+                      src="/favicon.svg"
+                      alt=""
                       className="university-logo"
                     />
                   </div>
@@ -96,10 +95,10 @@ const SignIn: React.FC = () => {
                 
                 <div className="mb-4">
                   <h1 className="text-2xl font-black bg-gradient-to-r from-amber-600 to-blue-600 bg-clip-text text-transparent mb-1">
-                    Somali National University
+                    Online Voting System
                   </h1>
                   <h2 className="text-lg font-bold text-gray-800 dark:text-gray-200">
-                    Online Voting System
+                    For university elections
                   </h2>
                 </div>
                 <h3 className="text-xl font-bold text-gray-800 dark:text-gray-200 mb-2">
@@ -195,8 +194,16 @@ const SignIn: React.FC = () => {
               </form>
 
               <div className="mt-8 pt-6 border-t border-gray-200 dark:border-slate-700">
-                <p className="text-xs text-center text-gray-500 dark:text-gray-400">
-                  © {currentYear} Somali National University. All rights reserved.
+                <p className="text-xs text-center text-gray-600 dark:text-gray-300">
+                  A portfolio project by{' '}
+                  <a
+                    href="https://injineerdaacad.dev"
+                    className="font-semibold text-blue-700 dark:text-blue-300 underline"
+                  >
+                    Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+                  </a>
+                  . It isn't a university's official website. Use only the sign-in you were
+                  given for it.
                 </p>
               </div>
             </div>

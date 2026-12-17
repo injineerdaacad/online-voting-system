@@ -10,6 +10,7 @@ import {
   Modal,
   ScrollView,
   Keyboard,
+  Linking,
 } from "react-native";
 import styles from "../../assets/styles/login.styles";
 import { useEffect, useRef, useState } from "react";
@@ -226,6 +227,24 @@ export default function Login() {
               </TouchableOpacity>
             </View>
           </View>
+
+          {Platform.OS === "web" && (
+            <View style={styles.aboutContainer}>
+              <Text style={styles.aboutText}>
+                Online Voting System: a portfolio project by{" "}
+                <Text
+                  style={styles.aboutLink}
+                  accessibilityRole="link"
+                  onPress={() => Linking.openURL("https://injineerdaacad.dev")}
+                >
+                  Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+                </Text>
+                . It isn&apos;t a university&apos;s official website.
+                Use only the sign-in you were given for it.
+              </Text>
+            </View>
+          )}
+
           <Modal
             visible={errorModalVisible}
             transparent
