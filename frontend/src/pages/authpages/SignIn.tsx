@@ -200,7 +200,7 @@ const SignIn: React.FC = () => {
                     href="https://injineerdaacad.dev"
                     className="font-semibold text-blue-700 dark:text-blue-300 underline"
                   >
-                    Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+                    Eng. Mohamed Ahmed Yusuf (Engineer Honest)
                   </a>
                   . It isn't a university's official website. Use only the sign-in you were
                   given for it.

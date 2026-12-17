@@ -66,7 +66,7 @@ export default function RootLayout() {
           <title>OVS Vote · Online Voting System, student app</title>
           <meta
             name="description"
-            content="The student app of the Online Voting System: see elections, vote and follow the results. Built by Eng. Mohamed Ahmed Yusuf (Eng. Honest) in Mogadishu."
+            content="The student app of the Online Voting System: see elections, vote and follow the results. Built by Eng. Mohamed Ahmed Yusuf (Engineer Honest) in Mogadishu."
           />
         </Head>
       )}
