@@ -13,8 +13,7 @@ export default function Root({ children }) {
           name="viewport"
           content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
         />
-        <title>SNU Vote</title>
-        <meta name="description" content="Somali National University student voting app" />
+        {/* The title and description are in _layout.jsx: one here would come after Expo's own empty one */}
 
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#4CAF50" />
@@ -24,7 +23,7 @@ export default function Root({ children }) {
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-title" content="SNU Vote" />
+        <meta name="apple-mobile-web-app-title" content="OVS Vote" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 
         <ScrollViewStyleReset />

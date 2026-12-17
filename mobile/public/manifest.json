@@ -1,7 +1,7 @@
 {
-  "name": "SNU Online Voting System",
-  "short_name": "SNU Vote",
-  "description": "Somali National University student voting app",
+  "name": "OVS Vote · Online Voting System",
+  "short_name": "OVS Vote",
+  "description": "The student app of the Online Voting System, a demonstration",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
