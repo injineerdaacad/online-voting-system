@@ -1,13 +1,14 @@
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 
 import { SplashScreen, Stack, useRouter, useSegments } from "expo-router";
+import Head from "expo-router/head";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import SafeScreen from "../components/SafeScreen";
 import { StatusBar } from "expo-status-bar";
 import { useFonts } from "expo-font";
 import { useAuthStore } from "../store/authStore";
 import { useEffect } from "react";
-import { View, Text, ActivityIndicator } from "react-native";
+import { View, Text, ActivityIndicator, Platform } from "react-native";
 import apiService from "../services/api";
 
 SplashScreen.preventAutoHideAsync();
@@ -60,6 +61,15 @@ export default function RootLayout() {
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
+      {Platform.OS === "web" && (
+        <Head>
+          <title>OVS Vote · Online Voting System, student app</title>
+          <meta
+            name="description"
+            content="The student app of the Online Voting System: see elections, vote and follow the results. Built by Eng. Mohamed Ahmed Yusuf (Eng. Honest) in Mogadishu."
+          />
+        </Head>
+      )}
       <SafeAreaProvider>
         <SafeScreen>
           {(!fontsLoaded && !fontError) || isCheckingAuth ? (

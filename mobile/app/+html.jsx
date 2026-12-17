@@ -13,8 +13,7 @@ export default function Root({ children }) {
           name="viewport"
           content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
         />
-        <title>OVS Vote · Online Voting System, student app</title>
-        <meta name="description" content="The student app of the Online Voting System: see elections, vote and follow the results. A demonstration by Eng. Mohamed Ahmed Yusuf (Eng. Honest) in Mogadishu." />
+        {/* The title and description are in _layout.jsx: one here would come after Expo's own empty one */}
 
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#4CAF50" />
