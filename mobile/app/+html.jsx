@@ -14,7 +14,7 @@ export default function Root({ children }) {
           content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
         />
         <title>SNU Vote</title>
-        <meta name="description" content="Somalia National University student voting app" />
+        <meta name="description" content="Somali National University student voting app" />
 
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#4CAF50" />

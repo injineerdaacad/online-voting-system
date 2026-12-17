@@ -126,7 +126,7 @@ const AppSidebar: React.FC = () => {
                   Online Voting System
                 </h2>
                 <p className="text-[10px] text-gray-500 dark:text-gray-400">
-                  Somalia National University
+                  Somali National University
                 </p>
               </div>
             </>
@@ -135,7 +135,7 @@ const AppSidebar: React.FC = () => {
               src="/images/brand/Logo.png" 
               alt="SNU" 
               className="h-9 w-auto"
-              title="Somalia National University - Go to Dashboard"
+              title="Somali National University - Go to Dashboard"
             />
           )}
         </button>
