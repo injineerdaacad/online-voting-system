@@ -50,7 +50,7 @@ const SignIn: React.FC = () => {
                 <div className="inline-flex items-center justify-center w-32 h-32 university-logo-container">
                   <img
                     src="/images/brand/Logo.png"
-                    alt="Somalia National University"
+                    alt="Somali National University"
                     className="university-logo"
                   />
                 </div>
@@ -58,7 +58,7 @@ const SignIn: React.FC = () => {
 
               <div className="mb-6">
                 <h1 className="text-5xl lg:text-6xl font-black bg-gradient-to-r from-amber-600 via-blue-600 to-red-600 bg-clip-text text-transparent mb-2 leading-tight">
-                  Somalia National University
+                  Somali National University
                 </h1>
                 <div className="w-24 h-1 bg-gradient-to-r from-amber-500 to-blue-500 mx-auto rounded-full"></div>
               </div>
@@ -88,7 +88,7 @@ const SignIn: React.FC = () => {
                   <div className="inline-flex items-center justify-center w-24 h-24 university-logo-container-mobile">
                     <img
                       src="/images/brand/Logo.png"
-                      alt="Somalia National University"
+                      alt="Somali National University"
                       className="university-logo"
                     />
                   </div>
@@ -96,7 +96,7 @@ const SignIn: React.FC = () => {
                 
                 <div className="mb-4">
                   <h1 className="text-2xl font-black bg-gradient-to-r from-amber-600 to-blue-600 bg-clip-text text-transparent mb-1">
-                    Somalia National University
+                    Somali National University
                   </h1>
                   <h2 className="text-lg font-bold text-gray-800 dark:text-gray-200">
                     Online Voting System
@@ -196,7 +196,7 @@ const SignIn: React.FC = () => {
 
               <div className="mt-8 pt-6 border-t border-gray-200 dark:border-slate-700">
                 <p className="text-xs text-center text-gray-500 dark:text-gray-400">
-                  © {currentYear} Somalia National University. All rights reserved.
+                  © {currentYear} Somali National University. All rights reserved.
                 </p>
               </div>
             </div>

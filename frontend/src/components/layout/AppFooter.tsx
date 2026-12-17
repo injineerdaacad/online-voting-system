@@ -30,12 +30,12 @@ const AppFooter: React.FC = () => {
                   SNU
                 </h3>
                 <p className="text-xs text-slate-400">
-                  Somalia National University
+                  Somali National University
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Empowering democracy through secure and transparent online voting systems for the Somalia National University community.
+              Empowering democracy through secure and transparent online voting systems for the Somali National University community.
             </p>
             <div className="flex items-center space-x-2 text-xs sm:text-sm text-slate-400">
               <Shield className="h-3 w-3 sm:h-4 sm:w-4 text-university-gold-400" />
@@ -106,7 +106,7 @@ const AppFooter: React.FC = () => {
           <div className="space-y-2 sm:space-y-3">
             <h4 className="text-sm sm:text-base lg:text-lg font-semibold text-university-red-400">Contact</h4>
             <div className="space-y-1 sm:space-y-1.5 text-xs sm:text-sm text-slate-300">
-              <p>Somalia National University</p>
+              <p>Somali National University</p>
               <p>Mogadishu, Somalia</p>
               <p className="text-slate-400">info@snu.edu.so</p>
               <p className="text-slate-400">+252 615 600 765</p>
@@ -119,7 +119,7 @@ const AppFooter: React.FC = () => {
         <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-4 lg:py-6">
           <div className="flex flex-col sm:flex-row items-center justify-between space-y-2 sm:space-y-0">
             <div className="flex flex-col sm:flex-row items-center space-y-1 sm:space-y-0 sm:space-x-2 text-xs sm:text-sm text-slate-400">
-              <span>© {currentYear} Somalia National University</span>
+              <span>© {currentYear} Somali National University</span>
               <span className="hidden sm:inline">•</span>
               <span>All rights reserved</span>
             </div>
