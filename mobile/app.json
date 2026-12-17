@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "SNU Online Voting System",
+    "name": "Online Voting System",
     "slug": "ovs",
     "description": "An e-voting application built with Expo and React Native.",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/SNU.png",
+    "icon": "./assets/images/ovs-icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -16,7 +16,7 @@
     "android": {
       "softwareKeyboardLayoutMode": "resize",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/Logo.png",
+        "foregroundImage": "./assets/images/ovs-icon.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.zayid.evoting"
@@ -31,7 +31,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/SNU.png",
+          "image": "./assets/images/ovs-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"

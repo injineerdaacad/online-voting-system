@@ -117,8 +117,8 @@ const AppSidebar: React.FC = () => {
           {isOpen ? (
             <>
               <img 
-                src="/images/brand/Logo.png" 
-                alt="SNU Logo" 
+                src="/favicon.svg"
+                alt=""
                 className="h-9 w-auto"
               />
               <div>
@@ -126,16 +126,16 @@ const AppSidebar: React.FC = () => {
                   Online Voting System
                 </h2>
                 <p className="text-[10px] text-gray-500 dark:text-gray-400">
-                  Somali National University
+                  For university elections
                 </p>
               </div>
             </>
           ) : (
             <img 
-              src="/images/brand/Logo.png" 
-              alt="SNU" 
+              src="/favicon.svg"
+              alt="Online Voting System"
               className="h-9 w-auto"
-              title="Somali National University - Go to Dashboard"
+              title="Online Voting System - Go to Dashboard"
             />
           )}
         </button>

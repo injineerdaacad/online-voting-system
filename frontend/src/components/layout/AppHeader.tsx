@@ -41,8 +41,8 @@ const AppHeader: React.FC = () => {
           >
             <div className="h-8 w-8 sm:h-10 sm:w-10 bg-gradient-to-br from-university-gold-500 to-university-blue-600 rounded-2xl flex items-center justify-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 flex-shrink-0">
               <img 
-                src="/images/brand/Logo.png" 
-                alt="SNU Logo" 
+                src="/favicon.svg"
+                alt=""
                 className="h-6 w-6 sm:h-8 sm:w-8 object-contain"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
@@ -56,8 +56,8 @@ const AppHeader: React.FC = () => {
                 <span className="md:hidden">OVS</span>
               </h1>
               <p className="text-xs sm:text-sm md:text-base font-semibold text-university-blue-600 dark:text-university-blue-400 uppercase tracking-wide whitespace-nowrap">
-                <span className="hidden lg:inline">SOMALIA NATIONAL UNIVERSITY</span>
-                <span className="lg:hidden">SNU</span>
+                <span className="hidden lg:inline">For university elections</span>
+                <span className="lg:hidden">Elections</span>
               </p>
             </div>
           </button>

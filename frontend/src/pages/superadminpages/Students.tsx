@@ -1420,7 +1420,7 @@ const StudentsTable: React.FC = () => {
                       full_name: studentFromAPI.student_data.full_name,
                       username: username,
                       student_id: studentFromAPI.student_data.student_id.trim().toUpperCase(),
-                      email: email || `student.${studentFromAPI.student_data.student_id.toLowerCase()}@snu.edu.so`,
+                      email: email || `student.${studentFromAPI.student_data.student_id.toLowerCase()}@example.com`,
                       phone: studentFromAPI.student_data.phone || '',
                       password: password,
                       confirm_password: confirm_password,

@@ -1,5 +1,5 @@
 {
-  "name": "SNU Online Voting System",
+  "name": "online-voting-system-app",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
