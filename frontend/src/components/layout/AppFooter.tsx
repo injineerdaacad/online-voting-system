@@ -20,22 +20,22 @@ const AppFooter: React.FC = () => {
             <div className="flex items-center space-x-2 sm:space-x-3">
               <div className="h-7 w-7 sm:h-8 sm:w-8 lg:h-10 lg:w-10 bg-gradient-to-br from-university-gold-500 to-university-blue-600 rounded-xl flex items-center justify-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
                 <img 
-                  src="/images/brand/Logo.png" 
-                  alt="SNU Logo" 
+                  src="/favicon.svg"
+                  alt=""
                   className="h-5 w-5 sm:h-6 sm:w-6 lg:h-8 lg:w-8 object-contain"
                 />
               </div>
               <div>
                 <h3 className="text-sm sm:text-base lg:text-lg font-bold bg-gradient-to-r from-university-gold-400 to-university-blue-400 bg-clip-text text-transparent">
-                  SNU
+                  OVS
                 </h3>
                 <p className="text-xs text-slate-400">
-                  Somali National University
+                  Online Voting System
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Empowering democracy through secure and transparent online voting systems for the Somali National University community.
+              Secure and transparent online voting for university elections.
             </p>
             <div className="flex items-center space-x-2 text-xs sm:text-sm text-slate-400">
               <Shield className="h-3 w-3 sm:h-4 sm:w-4 text-university-gold-400" />
@@ -106,10 +106,11 @@ const AppFooter: React.FC = () => {
           <div className="space-y-2 sm:space-y-3">
             <h4 className="text-sm sm:text-base lg:text-lg font-semibold text-university-red-400">Contact</h4>
             <div className="space-y-1 sm:space-y-1.5 text-xs sm:text-sm text-slate-300">
-              <p>Somali National University</p>
+              <p>Eng. Mohamed Ahmed Yusuf (Engineer Honest)</p>
               <p>Mogadishu, Somalia</p>
-              <p className="text-slate-400">info@snu.edu.so</p>
-              <p className="text-slate-400">+252 615 600 765</p>
+              <a href="https://injineerdaacad.dev" className="text-slate-300 underline">
+                injineerdaacad.dev
+              </a>
             </div>
           </div>
         </div>
@@ -119,14 +120,14 @@ const AppFooter: React.FC = () => {
         <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-4 lg:py-6">
           <div className="flex flex-col sm:flex-row items-center justify-between space-y-2 sm:space-y-0">
             <div className="flex flex-col sm:flex-row items-center space-y-1 sm:space-y-0 sm:space-x-2 text-xs sm:text-sm text-slate-400">
-              <span>© {currentYear} Somali National University</span>
+              <span>© {currentYear} Eng. Mohamed Ahmed Yusuf</span>
               <span className="hidden sm:inline">•</span>
               <span>All rights reserved</span>
             </div>
             <div className="flex items-center space-x-1 sm:space-x-2 text-xs sm:text-sm text-slate-400">
               <span>Made with</span>
               <Heart className="h-3 w-3 sm:h-4 sm:w-4 text-university-red-400 animate-pulse" />
-              <span>for SNU Community</span>
+              <span>for university elections</span>
             </div>
           </div>
         </div>

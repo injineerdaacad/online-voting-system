@@ -742,7 +742,7 @@ const UserProfiles: React.FC = () => {
             </div>
             <div className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
               <span>Powered by</span>
-              <span className="font-semibold text-amber-600 dark:text-amber-400">Somali National University</span>
+              <span className="font-semibold text-amber-600 dark:text-amber-400">Online Voting System</span>
             </div>
           </div>
         </div>
