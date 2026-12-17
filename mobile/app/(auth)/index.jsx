@@ -237,7 +237,7 @@ export default function Login() {
                   accessibilityRole="link"
                   onPress={() => Linking.openURL("https://injineerdaacad.dev")}
                 >
-                  Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+                  Eng. Mohamed Ahmed Yusuf (Engineer Honest)
                 </Text>
                 . It isn&apos;t a university&apos;s official website.
                 Use only the sign-in you were given for it.
