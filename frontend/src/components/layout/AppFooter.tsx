@@ -106,7 +106,7 @@ const AppFooter: React.FC = () => {
           <div className="space-y-2 sm:space-y-3">
             <h4 className="text-sm sm:text-base lg:text-lg font-semibold text-university-red-400">Contact</h4>
             <div className="space-y-1 sm:space-y-1.5 text-xs sm:text-sm text-slate-300">
-              <p>Eng. Mohamed Ahmed Yusuf (Engineer Honest)</p>
+              <p>Mohamed Ahmed Yusuf</p>
               <p>Mogadishu, Somalia</p>
               <a href="https://injineerdaacad.dev" className="text-slate-300 underline">
                 injineerdaacad.dev
@@ -120,7 +120,7 @@ const AppFooter: React.FC = () => {
         <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-4 lg:py-6">
           <div className="flex flex-col sm:flex-row items-center justify-between space-y-2 sm:space-y-0">
             <div className="flex flex-col sm:flex-row items-center space-y-1 sm:space-y-0 sm:space-x-2 text-xs sm:text-sm text-slate-400">
-              <span>© {currentYear} Eng. Mohamed Ahmed Yusuf</span>
+              <span>© {currentYear} Mohamed Ahmed Yusuf</span>
               <span className="hidden sm:inline">•</span>
               <span>All rights reserved</span>
             </div>

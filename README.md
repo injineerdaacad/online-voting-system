@@ -536,7 +536,7 @@ This project is licensed under the MIT License.
 
 ---
 
-Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
+Built by [Mohamed Ahmed Yusuf](https://injineerdaacad.dev).
 
 Repository: https://github.com/injineerdaacad/online-voting-system
 
